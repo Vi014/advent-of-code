@@ -1,3 +1,7 @@
+package `2024`.`08`.Part2
+
+import readInput
+
 fun main() {
     val input = readInput("input")
 

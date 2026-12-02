@@ -1,3 +1,7 @@
+package `2024`.`09`.Part2
+
+import readInput
+
 fun main() {
     val input = readInput("input")[0]
     val defragmented = mutableListOf<Int>()
