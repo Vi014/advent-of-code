@@ -1,4 +1,4 @@
-rootProject.name = "friendly-rotary-phone"
+rootProject.name = "advent-of-code"
 
 dependencyResolutionManagement {
     repositories {
