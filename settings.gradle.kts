@@ -1,4 +1,4 @@
-rootProject.name = "advent-of-code"
+rootProject.name = "advent-of-code-"
 
 dependencyResolutionManagement {
     repositories {
